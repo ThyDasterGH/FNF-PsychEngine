@@ -1,0 +1,7 @@
+{
+    "name": "Pre-Compile",
+    "description": "I use this mod to test stuff before compiling it into the game.",
+    "restart": false,
+    "runsGlobally": false,
+    "color": [20, 20, 20]
+}
